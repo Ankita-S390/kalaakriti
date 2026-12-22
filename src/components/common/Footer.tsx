@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Heart, ShieldCheck, Sparkles, Store, Compass } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { BrandLogo } from './BrandLogo';
+import kalaakritiLogo from '../../../Screenshot 2026-12-22 215442.png';
 
 export const Footer: React.FC = () => {
   const { t } = useLanguage();
@@ -59,9 +60,9 @@ export const Footer: React.FC = () => {
           <div className="md:col-span-2 space-y-4">
             <div className="bg-white p-2 rounded-xl inline-block shadow-sm">
               <img
-                src="/kalaakriti-logo.jpg"
+                src={kalaakritiLogo}
                 alt="Kalaakriti — beyond every craft, lies a story"
-                className="h-12 w-auto object-contain"
+                className="h-10 sm:h-12 w-auto object-contain"
               />
             </div>
 
