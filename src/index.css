@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-parchment-50 text-charcoal font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight text-charcoal;
+  }
+}
+
+/* Ensure bulletproof contrast for craft badges, buttons, and banners */
+.bg-earthyGreen-900, .bg-forest-900 { background-color: #1C3328 !important; }
+.bg-earthyGreen-800, .bg-forest-800 { background-color: #213D2F !important; }
+.bg-earthyGreen-700, .bg-forest-700 { background-color: #264B38 !important; }
+.bg-earthyGreen-600, .bg-forest-600 { background-color: #2D5A43 !important; }
+.bg-dullRed-600 { background-color: #B84A39 !important; }
+.bg-dullRed-700 { background-color: #9A3A2C !important; }
+.bg-mustard-500 { background-color: #E5A93C !important; }
+.bg-indigoCraft-600 { background-color: #2B4C7E !important; }
+.bg-terracotta-600 { background-color: #B04423 !important; }
+.bg-terracotta-700 { background-color: #91351A !important; }
+
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F9F5EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D5C2A5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C85A32;
+}
